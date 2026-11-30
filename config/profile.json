@@ -1,0 +1,13 @@
+{
+  "package": "Chromium Web Browser",
+  "version": "v1.3.2",
+  "buildId": "4b7bfd7a",
+  "architecture": "x86_64",
+  "os": "Windows 10 / Windows 11",
+  "environment": {
+    "portableMode": true,
+    "hardwareAcceleration": "auto",
+    "checkUpdatesOnLaunch": false,
+    "logLevel": "info"
+  }
+}
